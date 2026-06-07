@@ -1,0 +1,9 @@
+~$*.xlsx
+*.xlsm
+.~lock*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak
